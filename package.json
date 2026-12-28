@@ -1,0 +1,28 @@
+{
+    "name": "d3-line-chart-sdk",
+    "version": "0.0.1",
+    "description": "D3 line chart for UI Builder, built and deployed with the ServiceNow SDK",
+    "license": "UNLICENSED",
+    "private": true,
+    "config": {
+        "instance": "https://dev524275.service-now.com"
+    },
+    "imports": {
+        "#now:*": "./@types/servicenow/fluent/*/index.js"
+    },
+    "scripts": {
+        "dev": "node scripts/dev.mjs",
+        "bundle": "node scripts/bundle.mjs",
+        "generate": "node scripts/generate.mjs",
+        "build": "npm run bundle && npm run generate && now-sdk build && node scripts/check-build.mjs",
+        "deploy": "now-sdk install",
+        "transform": "now-sdk transform",
+        "types": "now-sdk dependencies"
+    },
+    "devDependencies": {
+        "@servicenow/glide": "27.0.5",
+        "@servicenow/sdk": "4.15.0",
+        "d3": "7.9.0",
+        "esbuild": "0.28.2"
+    }
+}
