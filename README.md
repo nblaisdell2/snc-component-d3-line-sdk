@@ -1,6 +1,6 @@
 # D3 Line Chart, built with the ServiceNow SDK
 
-A pilot port of [`snc-component-d3-line`](../snc-component-d3-line) from `snc ui-component` to the
+A pilot port of [`snc-component-d3-line`](https://github.com/nblaisdell2/snc-component-d3-line) from `snc ui-component` to the
 ServiceNow SDK (Fluent). It is a UI Builder component plus the server code that feeds it, deployed
 as one scoped app.
 
